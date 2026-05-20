@@ -1,0 +1,175 @@
+/* fonde da meu texto do nav*/
+@import url('https://fonts.googleapis.com/css2?family=Alice&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Goldman:wght@400;700&display=swap');
+
+/*fonte do meu h3*/
+@import url('https://fonts.googleapis.com/css2?family=Alice&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Goldman:wght@400;700&family=Great+Vibes&display=swap');
+
+/*fonte do meu h2*/
+@import url('https://fonts.cdnfonts.com/css/brittany-signature');
+
+/*fonte dos titulos*/
+@import url('https://fonts.googleapis.com/css2?family=Alice&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Goldman:wght@400;700&family=Great+Vibes&display=swap');
+
+/*fonte dos contatos*/
+@import url('https://fonts.googleapis.com/css2?family=Alice&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Goldman:wght@400;700&family=Great+Vibes&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+
+nav{
+    background-color: #0e5384;
+    padding: 40px 60px;
+    
+}
+a{
+    color: black;
+    padding: 15px 15px;
+    font-size: 35px;
+    font-family: "Alice", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+main{
+    background: linear-gradient(to right, #5de0e6, #004aad);
+}
+h3{
+    font-family: "Great Vibes", cursive;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+}
+h2{
+    font-family: 'Brittany Signature', sans-serif;
+    text-align: center;
+}
+.eu { /*article dos personagens*/
+   
+    font-size: 70px;
+    padding: 5px;
+    background-color: #d4eefb;
+    border-radius: 50%;
+    width: 100%;
+}
+
+.eu img{  /*article do minha foto*/
+    width: 400px;
+    border-radius: 80%;
+    padding: 5px;
+    background-color: #d4eefb;
+}
+.secão_eu{
+    display: flex;
+    width: 100%;
+    gap: 50px;
+    justify-content: start;
+
+}
+.secão_eu article{
+    margin: 20px;
+}
+
+.titulo{ /*titulo da section sonre mim*/
+    text-align: center;
+    background-color: #0e5384;
+    padding: 40px 60px;
+    font-family: "Great Vibes", cursive;
+    font-weight: 400;
+    font-style: normal;
+    margin: 20px 0;
+
+}
+
+ /*section sobre mim*/
+.sobre_mim {
+   
+    font-size: 70px;
+    padding: 5px;
+    background-color: #d4eefb;
+    border-radius: 0 300px 300px 0;
+}
+#foto{  /*uma foto minha*/
+    width: 400px;
+    border-radius: 50px 50px 0 0; 
+    border: 5px solid white;
+}
+.secão_sobre_mim{
+    display: flex;
+    justify-content: space-between;
+    gap:50px
+    
+}
+.secão_sobre_mim article{ /*article do sobre mim*/
+    
+}
+
+ /* section da secão de PROJETOS*/
+.secão_projetos{
+    display: flex;
+    justify-content: space-around;
+    padding: 70px;
+
+}
+
+
+.primeiro_projetos{
+    font-size: 70px;
+    padding: 5px;
+    background-color: #0e5384;
+}
+
+.segundo_projetos{
+    font-size: 70px;
+    padding: 5px;
+    background-color: #84830E;
+}
+
+/*section de habilidades*/
+.secão_habilidades{
+    display: flex;
+    padding: 20px;
+}
+.logo_html{
+    width: 300px;
+    height: 300px;
+    margin: 28px;
+git con
+}
+
+/*ultima pagina*/
+.secão_contatos{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    margin: 40px;
+    background-color:#0e5384;
+    border-radius: 60px;
+    width: 800px;
+    margin: auto;
+}
+.logos{
+    width: 100px;
+    height: 100px;
+}
+.contato{
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 50px;
+    font-style: normal;
+    font-variation-settings: 
+    "wdth" 100;
+}
+.foto-nome{
+    display: flex;
+    align-items:center;
+    gap: 20px;
+
+}
+
+
+
+
+
